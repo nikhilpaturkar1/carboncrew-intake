@@ -1,0 +1,75 @@
+{
+  "skills": {
+    "ask-docs": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "6b97054a4ad1672a4ec48419d3ef42a1cb83b4ca3182b576bc50816eb3efdbc3",
+      "skillPath": "skills/ask-docs/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "build-flow": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "f322cb343519e17cc9f192ce8cc61cd55fe903d7f251a9c3789c43e3f349fefd",
+      "skillPath": "skills/build-flow/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "call-deployed-crew": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "4b7054425f1cb10016048ff1961ecafa29115f567791dcc751f37458d452867a",
+      "skillPath": "skills/call-deployed-crew/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "check-crewai-api": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "9d138989eaf1006ea1fe0e651031b7fd1c54eae17da68c1a2c9dfa8c60119c59",
+      "skillPath": "skills/check-crewai-api/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "connect-tools-and-mcp": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "cfcbb6880fc3877be7a64f7c8b674fcf030304e71d6f0a0e9809c9c6eaf7162d",
+      "skillPath": "skills/connect-tools-and-mcp/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "deploy-to-amp": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "5ec0bdbbe70e5c243538441d73c6d5fb360ca4c652d680b823cbd91ce3527c96",
+      "skillPath": "skills/deploy-to-amp/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "design-agent": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "4a42049ef8ade0de44286f5f3b4237d57deecd4082d40f860c2ce43202287335",
+      "skillPath": "skills/design-agent/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "design-task": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "40adc843777e50022dfc4be8cc4d63f19f2563c1d337cb754b528fe0669d5d90",
+      "skillPath": "skills/design-task/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "getting-started": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "23ab46622e300309226ee0ca61b9a5a20d0b321a49f18601ac300def31589c19",
+      "skillPath": "skills/getting-started/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    },
+    "test-crewai-project": {
+      "commit": "bebb6e8fc10bb8d07961969fb7bfd7d6091b421a",
+      "computedHash": "208c0d1dac12c6448eeb2f79ef332ca7cb3bc3cf444c8bee8f49df41e8fb37d5",
+      "skillPath": "skills/test-crewai-project/SKILL.md",
+      "source": "crewAIInc/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
