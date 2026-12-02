@@ -1,0 +1,65 @@
+intake_task:
+  description: >
+    You are given an organization's answers to the CarbonCrew intake interview
+    (and possibly follow-up answers to earlier open questions). Build the
+    Organization Profile and the Data Requirements List for a Scope 1 & 2
+    footprint.
+
+
+    INTAKE ANSWERS:
+
+    {intake_answers}
+
+
+    FOLLOW-UP ANSWERS (may be empty; they override the intake answers where they conflict):
+
+    {follow_up_answers}
+
+
+    Reporting period given separately by the requester (may be empty): {reporting_period}
+
+
+    Steps:
+
+    1. Profile: legal name, country, region/state, reporting period
+       (start/end dates; "calendar year 2025" = 2025-01-01..2025-12-31),
+       sector, employee count, site count and site names. Leave a field null
+       when the answers do not state it - never invent it.
+
+    2. Emission sources: for each Scope 1 / Scope 2 source the answers show
+       the organization ACTUALLY has, create an EmissionSource (one per
+       site where that matters) with present=true. Use ONLY these categories:
+
+    {category_catalog}
+
+       Heat pumps and electric heating are covered by purchased_electricity
+       (no separate source). A green tariff claim goes in the
+       purchased_electricity source's notes. Never include Scope 3
+       (business travel, commuting, waste, purchased goods, freight...).
+
+    3. If the organization is unsure whether a source exists, create it with
+       present=false AND add a specific question to open_questions. Do not
+       drop it and do not assume it.
+
+    4. Data requirements: for every present source, one DataRequirement with
+       the document types to collect (prefer documents the organization said
+       it HAS; if it has no bills/records for a source, say which alternative
+       record to collect and add an open question), the expected unit
+       allowed for its category, the same scope, and required=true when the
+       source is needed for a valid footprint.
+
+    5. open_questions: only unresolved emission-source gaps or missing
+       required profile fields (legal name, country, region, reporting
+       period). Each question must be concrete and non-technical.
+
+    6. ready_for_collection: true only when the period and region are known,
+       every present source has a required data requirement, and there are no
+       open questions.
+
+  expected_output: >
+    A single IntakeOutput JSON object, schema-valid, with no text before or
+    after it: profile, emission_sources (Scope 1/2 only, catalog categories,
+    unique source_ids), data_requirements (one or more per present source,
+    with document_types, a category-correct expected_unit, scope and
+    required), open_questions for every unknown, and ready_for_collection.
+  agent: intake_coordinator
